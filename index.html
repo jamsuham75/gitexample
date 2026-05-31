@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🌿 GreenStore</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- 헤더 -->
+  <header class="site-header">
+    <div class="header-inner">
+      <h1 class="logo">🌿 GreenStore</h1>
+      <div class="search-wrap">
+        <input type="text" id="searchInput" placeholder="🔍 검색...">
+      </div>
+      <button class="cart-btn" id="cartBtn" aria-label="장바구니">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- 메인 -->
+  <main class="main">
+    <!-- 필터 + 정렬 -->
+    <div class="filter-bar">
+      <div class="categories">
+        <button class="cat-btn active" data-category="all">전체</button>
+        <button class="cat-btn" data-category="plant">식물</button>
+        <button class="cat-btn" data-category="tool">도구</button>
+        <button class="cat-btn" data-category="pot">화분</button>
+      </div>
+      <select id="sortSelect">
+        <option value="popular">인기순</option>
+        <option value="price-asc">가격 낮은순</option>
+        <option value="price-desc">가격 높은순</option>
+        <option value="name">이름순</option>
+      </select>
+    </div>
+
+    <!-- 상품 그리드 -->
+    <div class="product-grid" id="productGrid"></div>
+    <p class="empty" id="emptyMsg" hidden>검색 결과가 없습니다</p>
+  </main>
+
+  <!-- 장바구니 패널 -->
+  <aside class="cart-panel" id="cartPanel">
+    <header class="cart-header">
+      <h2>장바구니</h2>
+      <button class="close-btn" id="closeCart" aria-label="닫기">✕</button>
+    </header>
+    <ul class="cart-list" id="cartList"></ul>
+    <footer class="cart-footer">
+      <div class="total">합계: <span id="cartTotal">0</span>원</div>
+      <button class="btn-checkout" id="checkoutBtn">주문하기</button>
+    </footer>
+  </aside>
+  <div class="overlay" id="overlay"></div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

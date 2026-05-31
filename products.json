@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "몬스테라 델리시오사",
+    "category": "plant",
+    "price": 28000,
+    "image": "https://picsum.photos/seed/p1/400/300",
+    "description": "넓은 잎이 인상적인 인기 관엽식물",
+    "popular": 95
+  },
+  {
+    "id": 2,
+    "name": "산세베리아",
+    "category": "plant",
+    "price": 15000,
+    "image": "https://picsum.photos/seed/p2/400/300",
+    "description": "강한 생명력, 탁월한 공기 정화 능력",
+    "popular": 88
+  },
+  {
+    "id": 3,
+    "name": "토분 (중)",
+    "category": "pot",
+    "price": 8000,
+    "image": "https://picsum.photos/seed/p3/400/300",
+    "description": "통기성이 좋은 토분",
+    "popular": 72
+  },
+  {
+    "id": 4,
+    "name": "전정 가위",
+    "category": "tool",
+    "price": 12000,
+    "image": "https://picsum.photos/seed/p4/400/300",
+    "description": "식물 다듬기에 필수",
+    "popular": 65
+  }
+]
